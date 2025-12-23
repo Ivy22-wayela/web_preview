@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Me</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="mystyle.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<style>
+.hero {
+    background-image: url('call.jpeg'); /* replace with your image path */
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    color: white;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+    margin: 0;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+  }
+
+  /* Form styling */
+  .contact-form {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  .contact-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .contact-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+
+  .contact-form input, 
+  .contact-form textarea, 
+  .contact-form select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+
+  .contact-form button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+.contact-form button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #f9f5f3; /* gold accent */
+    color: #2c5e3f; /* black text */
+    border: 2px solid #2c5e3f; /* optional border */
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #2c5e3f; /* black on hover */
+    color: #f9f5f3; /* gold text on hover */
+}
+
+.contact-form button.clear-btn {
+    background-color: #2c5e3f; /* black for clear button */
+    color: #f9f5f3; /* gold text */
+}
+
+.contact-form button.clear-btn:hover {
+    background-color: #2c5e3f; /* gold on hover */
+    color: #2c5e3f; /* black text */
+}
+.contact-container {
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    flex-wrap: wrap; /* allows stacking on smaller screens */
+}
+
+.page-intro {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+}
+/* Flex container for contact section */
+.contact-container {
+    display: flex;
+    gap: 40px;           /* space between intro and form */
+    max-width: 1200px;   /* max width of the container */
+    margin: 40px auto;   /* center horizontally */
+    padding: 0 20px;
+    flex-wrap: wrap;     /* allows stacking on small screens */
+}
+
+/* Left side intro */
+.page-intro {
+    flex: 1;
+    min-width: 280px;    /* prevents it from getting too small */
+}
+
+/* Right side form */
+.contact-form {
+    flex: 1;
+    min-width: 300px;    /* prevents it from getting too small */
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;  /* stack intro and form vertically */
+        gap: 20px;               /* smaller gap for stacked layout */
+    }
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+    <header class="navbar">
+  <div class="nav-wrapper">
+
+    <!-- LOGO PLACEHOLDER -->
+    <div class="logo">
+      <img src="logo.png" alt="Company Logo">
+      <span>BBF & Stardust Co. Limited</span>
+    </div>
+
+    <span class="hamburger" id="hamburger">&#9776;</span>
+
+    <ul class="nav-menu" id="nav-menu">
+      <li><a class="active" href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="Services.html">PRODUCTS</a></li>
+      <li><a href="Publications.html">PUBLICATIONS</a></li>
+      <li><a href="Contact.html">CONTACT</a></li>
+    </ul>
+  </div>
+</header>
+
+<section>
+<div class="hero">
+  <h1>Get in Touch with Us</h1>
+</div>
+</section>
+
+
+
+<section><form class="contact-form"
+      action="https://formsubmit.co/sylvesterchizika@gmail.com"
+      method="POST">
+
+    <h2 style="color: #2c5e3f;">Contact Us</h2>
+
+    <label>Name</label>
+    <input type="text" name="name" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Country</label>
+    <select name="country" required>
+        <option value="">--Select Country--</option>
+        <option value="Kenya">Kenya</option>
+        <option value="USA">USA</option>
+        <option value="UK">UK</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <label>Service Needed</label>
+    <select name="service" required>
+        <option value="">--Select Service--</option>
+        <option value="Consulting">Consulting</option>
+        <option value="Research">Research</option>
+        <option value="Policy Brief">Policy Brief</option>
+         <option value="Other">Other</option>
+    </select>
+
+    <label>Message</label>
+    <textarea name="message" rows="5" required></textarea>
+
+    <!-- Disable Captcha -->
+    <input type="hidden" name="_captcha" value="false">
+
+    <!-- Redirect after submit -->
+    <input type="hidden" name="_next" value="thankyou.html">
+
+    <button type="submit">Send Message</button>
+    <button type="button" class="clear-btn" onclick="this.form.reset()">Clear Form</button>
+</form>
+
+  <div class="contact-form">
+      <p>Whether you need support with forestry research, environmental projects, or academic writing, feel free to reach out. All inquiries are handled professionally and confidentially.</p>
+      <div class="contact-info">
+          <p><strong>Email:</strong> sylvesterchizika.com</p>
+          <p><strong>Location:</strong> Kenya (Remote services available)</p>
+          <p><strong>Response Time:</strong> Within 24 hours</p>
+      </div>
+  </div></section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div>
+      <h3>ABOUT US</h3>
+      <a href="about.html">Who is BBF & Stardust Co. Limited?</a>
+    </div>
+
+    <div>
+      <h3>NEED HELP?</h3>
+      <a href="Contact.html">Contact Us</a>
+    </div>
+
+    <div>
+      <h3>LEGAL</h3>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+
+  </div><hr>
+
+ <p style="text-align:center;margin-top:20px;">
+    © 2025 BBF & Stardust Co. Limited. All rights reserved.
+  </p>
+   <div class="social-icons">
+  <a href="https://www.facebook.com/sylvesterchisika" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://www.tiktok.com/@sly_chizi" target="_blank">
+    <i class="fab fa-tiktok"></i>
+  </a>
+
+  <a href="https://wa.me/254724559723" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+</footer>
+
+<script src="myscript.js"></script>
+
+
+</body>
+</html>

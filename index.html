@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <title>Home Page</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mystyle.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style type="text/css">
+ 
+.hero {
+  min-height: 60vh;
+  background:
+    linear-gradient(rgba(15,118,110,0.45), rgba(15,118,110,0.45)),
+    url("new home.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.hero-content {
+  max-width: 800px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: white;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #e5e7eb;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  margin-bottom: 30px;
+}
+
+.hero button {
+  padding: 14px 32px;
+  border-radius: 40px;
+  border:2px solid #2c5e3f;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #f9f5f3;;
+  color: #2c5e3f;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+}
+
+.hero button:hover {
+ background-color: #2c5e3f; 
+    color: #f9f5f3;
+  transform: translateY(-2px);
+}
+
+/* ================= MAIN CONTENT ================= */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 70px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+.box {
+  background: white;
+  padding: 40px 35px;
+  border-radius: var(--radius);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-6px);
+}
+
+.box h2 {
+  color: #2c5e3f;
+  margin-bottom: 15px;
+}
+
+.box img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+
+.box ul {
+  margin: 15px 0 25px 18px;
+}
+
+.box li {
+  margin-bottom: 10px;
+}
+
+/* ================= MISSION ================= */
+.mission-section {
+  background: linear-gradient(to right, #f4f9f6, #e9f5ef);
+  padding: 90px 20px;
+}
+
+
+.section-title {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin-bottom: 60px;
+  color: #1f3d2b;
+}
+
+.mission-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.mission-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.08);
+  transition: all 0.4s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-10px);
+}
+.mission-card img {
+  width: 50%; /* relative to card width */
+  max-width: 200px; /* won’t grow too large */
+  margin-bottom: 20px;
+}
+
+
+.mission-card h2 {
+  color: #2c5e3f;
+  margin-bottom: 15px;
+}
+
+.mission-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mission-card ul li::before {
+  content: "✔ ";
+  color: #2c5e3f;
+  font-weight: bold;
+}
+
+
+
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-wrapper">
+
+    <!-- LOGO PLACEHOLDER -->
+    <div class="logo">
+      <img src="logo.png" alt="Company Logo">
+      <span>BBF & Stardust Co. Limited</span>
+    </div>
+
+    <span class="hamburger" id="hamburger">&#9776;</span>
+
+    <ul class="nav-menu" id="nav-menu">
+      <li><a class="active" href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="Services.html">PRODUCTS</a></li>
+      <li><a href="Publications.html">PUBLICATIONS</a></li>
+      <li><a href="Contact.html">CONTACT</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Who is <strong> BBF & Stardust Co. Limited</strong>?</h1>
+    <p><i>Protecting forests. Empowering minds. Building sustainable futures through knowledge and research.</i></p>
+    <button onclick="location.href='Contact.html'">Explore Our Work</button>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="container">
+
+  <div class="box">
+    <h2>What We do</h2>
+    <p>
+      We bridge the gap between environmental stewardship and academic excellence, offering integrated expertise in Forestry & Environmental Services and professional Research Writing.
+    </p><br><br>
+
+    <p><strong> Forestry & Environmental Services</strong></p>
+    <ul>
+      <li>Natural Resource Research – Data-driven assessments and inventories</li>
+      <li>Sustainable Forest Management – Planning, monitoring, and certification support</li>
+      <li>Environmental Conservation Awareness – Outreach, training, and stakeholder engagement</li>
+      <li>Climate Change & Ecosystem Studies – Impact analysis, adaptation strategies, and biodiversity conservation</li>
+    </ul><br>
+
+
+    <p><strong>Academic and Research Writing</strong></p>
+    <ul>
+      <li>Term Papers & Research Projects – Well-structured, referenced, and academically rigorous documents</li>
+      <li>Essays & Reports – Clear, concise, and compelling writing across disciplines</li>
+      <li>Literature Reviews – Comprehensive synthesis and critical analysis of existing research</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <img src="Home 2.jpeg" alt="Timely delivery">
+    <h2>Why Choose Us?</h2>
+    <ul>
+      <li>Dual Expertise – Unique synergy between field-based environmental science and academic rigor</li>
+      <li>Quality & Credibility – Research-backed content, prepared with attention to detail and integrity</li>
+      <li>Impact-Driven – Committed to fostering sustainability through knowledge and practical action</li>
+    </ul>
+    <p>
+      Whether you're managing a forest or crafting a research paper, we provide the expertise to help you succeed—ethically, sustainably, and effectively.
+    </p>
+  </div>
+
+</section>
+
+<!-- MISSION -->
+<section class="mission-section">
+  <h1 class="section-title">Our Purpose</h1>
+
+  <div class="mission-container">
+
+    <div class="mission-card">
+      <img src="Mission.jpeg" alt="Mission icon">
+      <h2>Mission</h2>
+      <p>
+        To promote sustainable forest management and environmental conservation
+        while providing high-quality, ethical, and research-driven academic
+        writing that supports students and professionals in achieving academic
+        excellence.
+      </p>
+    </div>
+
+    <div class="mission-card">
+      <img src="Vision.jpeg" alt="Vision icon">
+      <h2>Vision</h2>
+      <p>
+        To become a trusted voice in sustainable forestry and academic research,
+        inspiring environmental stewardship while empowering learners through
+        ethical, high-quality scholarly writing.
+      </p>
+    </div>
+
+    <div class="mission-card">
+      <img src="values.jpeg" alt="values icon">
+      <h2>Core Values</h2>
+      <ul>
+        <li>Sustainability</li>
+        <li>Excellence</li>
+        <li>Responsibility</li>
+        <li>Service Impact</li>
+        <li>Academic Integrity</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div>
+      <h3>ABOUT US</h3>
+      <a href="about.html">Who is BBF & Stardust Co. Limited?</a>
+    </div>
+
+    <div>
+      <h3>NEED HELP?</h3>
+      <a href="Contact.html">Contact Us</a>
+    </div>
+
+    <div>
+      <h3>LEGAL</h3>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+
+  </div><hr>
+
+ <p style="text-align:center;margin-top:20px;">
+    © 2025 BBF & Stardust Co. Limited. All rights reserved.
+  </p>
+   <div class="social-icons">
+  <a href="https://www.facebook.com/sylvesterchisika" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://www.tiktok.com/@sly_chizi" target="_blank">
+    <i class="fab fa-tiktok"></i>
+  </a>
+
+  <a href="https://wa.me/254724559723" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+</footer>
+
+<script src="myscript.js"></script>
+</body>
+</html>

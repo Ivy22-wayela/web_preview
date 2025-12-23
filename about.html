@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>About Sylvester</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="mystyle.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<style>
+	/* HERO SECTION */
+.hero {
+  width: 100%;
+  min-height: 300px;
+  background: linear-gradient(
+    rgba(15,118,110,0.2),
+    rgba(15,118,110,0.2)
+  ), url("About.jpeg") center/cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+
+
+.hero-content {
+  max-width: 1100px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+  color: white;
+}
+
+.hero img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 5px solid white;
+  justify-self: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #ffffff
+}
+
+
+	/* ABOUT SECTION */
+.about-section {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #f4f9f6, #ffffff);
+}
+
+/* GRID LAYOUT */
+.about-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* CARD STYLE */
+.about-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+/* MAIN CARD EMPHASIS */
+.about-main {
+    grid-column: span 2;
+}
+
+/* TYPOGRAPHY */
+.about-card h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #1f3d2b;
+}
+
+.about-card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    color: #2c5e3f;
+}
+
+.about-card p,
+.about-card li {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #444;
+}
+
+.about-card ul {
+    padding-left: 20px;
+}
+
+/* BUTTONS */
+.about-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.btn.primary {
+    background: #2c5e3f;
+    color: #ffffff;
+}
+
+.btn.primary:hover {
+    background: #1f3d2b;
+}
+
+/* Secondary Button */
+.btn.secondary {
+    border: 2px solid #2c5e3f;
+    color: #2c5e3f;
+}
+
+.btn.secondary:hover {
+    background: #2c5e3f;
+    color: #ffffff;
+}
+
+/* RESPONSIVE TWEAKS */
+@media (max-width: 768px) {
+    .about-main {
+        grid-column: span 1;
+    }
+
+    .about-card {
+        padding: 28px;
+    }
+
+    .about-card h1 {
+        font-size: 1.8rem;
+    }
+}
+
+
+
+
+</style>
+</head>
+
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-wrapper">
+
+    <!-- LOGO PLACEHOLDER -->
+    <div class="logo">
+      <img src="logo.png" alt="Company Logo">
+      <span>BBF & Stardust Co. Limited</span>
+    </div>
+
+    <span class="hamburger" id="hamburger">&#9776;</span>
+
+    <ul class="nav-menu" id="nav-menu">
+      <li><a class="active" href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="Services.html">PRODUCTS</a></li>
+      <li><a href="Publications.html">PUBLICATIONS</a></li>
+      <li><a href="Contact.html">CONTACT</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO IMAGE -->
+<section class="hero">
+  <h1>About BBF & Stardust Co. Limited</h1>
+</section>
+<section class="about-section">
+    <div class="about-grid">
+
+        <!-- Main About Card -->
+        <div class="about-card about-main">
+            <h1>About the Company</h1>
+            <h3>Core Services</h3>
+            <p>
+               <strong>Policy Research and Analysis</strong> <br>
+               We provide evidence-based policy research to support informed decision making. This includes problem analysis, policy option assessment, and development of practical, context-sensitive recommendations for public and private sector actors.
+            </p>
+            <p><strong>Policy Brief Development</strong><br>
+              We prepare clear, concise policy briefs that translate research findings into actionable insights for policymakers, development partners, and institutional leaders. Our briefs are tailored to specific audiences and aligned with national and sector priorities.
+               </p>
+               <p><strong>Monitoring, Evaluation, and Learning Support</strong><br>
+               We support results-based analysis through baseline studies, thematic reviews, learning briefs, and documentation of best practices and lessons learned.</p>
+
+            <div class="about-buttons">
+                <a href="Contact.html" class="btn primary">Contact Us</a>
+                <a href="Services.html" class="btn secondary">Products</a>
+            </div>
+        </div>
+
+        <!-- What I Do Card -->
+        <div class="about-card">
+            <h2>Research and Technical Writing Services</h2>
+            <p> <strong>Literature Reviews and Evidence Synthesis</strong><br>
+            We conduct systematic and narrative literature reviews, including desk studies, scoping reviews, and synthesis of academic and grey literature. Our work supports programme design, policy formulation, and strategic planning.</p>
+            <p><strong>Technical Writing and Reporting</strong><br>
+            We offer professional writing services for technical reports, concept notes, project proposals, analytical briefs, and knowledge products, ensuring clarity, accuracy, and compliance with client guidelines.</p>
+            <div class="about-buttons">
+              <a href="Publications.html" class="btn secondary">Our Publications</a>
+            </div>
+        </div>
+
+        <!-- Sectors of Focus Card (larger) -->
+        <div class="about-card about-main">
+           <h2>Sectors of Focus</h2>
+            <ol type="1">
+               <li>Environment and natural resources</li>
+               <li>Climate change and resilience</li>
+               <li>Forestry and landscape restoration</li>
+               <li>Sustainable development</li>
+               <li>Governance and public policy</li>
+               <li>Community-based and youth-led initiatives</li>
+            </ol>
+        </div>
+
+        <!-- Approach Card (smaller) -->
+        <div class="about-card">
+            <h2>Our Approach</h2>
+            <p>
+                Our work is grounded in rigorous research, local context, and practical relevance. We prioritise clarity, credibility, and usefulness, ensuring that evidence directly informs policy and programme action.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- THREE COLUMN SECTION -->
+
+  
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div>
+      <h3>ABOUT US</h3>
+      <a href="about.html">Who is BBF & Stardust Co. Limited?</a>
+    </div>
+
+    <div>
+      <h3>NEED HELP?</h3>
+      <a href="Contact.html">Contact Us</a>
+    </div>
+
+    <div>
+      <h3>LEGAL</h3>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+
+  </div><hr>
+
+ <p style="text-align:center;margin-top:20px;">
+    © 2025 BBF & Stardust Co. Limited. All rights reserved.
+  </p>
+  <div class="social-icons">
+  <a href="https://www.facebook.com/sylvesterchisika" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://www.tiktok.com/@sly_chizi" target="_blank">
+    <i class="fab fa-tiktok"></i>
+  </a>
+
+  <a href="https://wa.me/254724559723" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+</footer>
+
+<script src="myscript.js"></script>
+
+
+</body>
+</html>

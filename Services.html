@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="mystyle.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style type="text/css">
+	.hero {
+  width: 100%;
+  min-height: 450px;
+  background: linear-gradient(
+    rgba(15,118,110,0.5),
+    rgba(15,118,110,0.5)
+  ), url("back2.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.hero {
+  width: 100%;
+  min-height: 320px;
+  padding: 80px 20px;
+  background: linear-gradient(
+      rgba(15, 118, 110, 0.55),
+      rgba(15, 118, 110, 0.55)
+    ),
+    url("back2.jpg") center/cover no-repeat;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+
+.hero p {
+  max-width: 900px;
+  font-size: 1.15rem;
+  color: #f1f5f9;
+  line-height: 1.8;
+  opacity: 0.95;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 20px;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* FOUR IN ONE LINE */
+  gap: 20px;
+  padding: 40px 6%;
+  background: var(--light);
+}
+
+
+/* CONTENT BOX */
+.box {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  line-height: 1.7;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.box h2 {
+  margin-bottom: 15px;
+  color: #2c5e3f;
+  font-size: 22px;
+}
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: white;
+  color: var(--primary);
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: var(--accent);
+}
+.box img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+@media (max-width: 1100px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+/* PRODUCT CARD HOVER EFFECT */
+.box {
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* IMAGE ZOOM ON HOVER */
+.box img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.box:hover img {
+  transform: scale(1.05);
+}
+
+/* PRICE BADGE */
+.price-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: var(--accent);
+  color: #062e2b;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* BUTTON HOVER */
+.box button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  background: #2c5e3f;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.box button:hover {
+  background: var(--accent);
+  color: #062e2b;
+  transform: scale(1.05);
+}
+.tags {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  gap: 6px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+/* TAG COLORS */
+.tag.new {
+  background: #22c55e;
+}
+
+
+
+</style>
+
+<head>
+	<title>Services Offered</title>
+</head>
+<body>
+<header class="navbar">
+  <div class="nav-wrapper">
+
+    <!-- LOGO PLACEHOLDER -->
+    <div class="logo">
+      <img src="logo.png" alt="Company Logo">
+      <span>BBF & Stardust Co. Limited</span>
+    </div>
+
+    <span class="hamburger" id="hamburger">&#9776;</span>
+
+    <ul class="nav-menu" id="nav-menu">
+      <li><a class="active" href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="Services.html">PRODUCTS</a></li>
+      <li><a href="Publications.html">PUBLICATIONS</a></li>
+      <li><a href="Contact.html">CONTACT</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Explore Our Products</h1>
+  <p>Welcome. These are the cover pages of my books. Only cover pages are available here; full text is private. For purchase requests,  click the "Request a Copy" Button. You will recieve a PDF version of the book.</p>
+</section>
+<section class="container">
+
+  <div class="box">
+  	 <div class="tags">
+    <span class="tag new">NEW</span>
+    <span class="tag year">2025</span>
+  </div>
+  	<span class="price-badge">KES 500</span>
+  	<img src="SMART FORESTS.jpg" alt="Smart Forests">
+    <h2>Smart Forests<br>2025</h2>
+    <p>
+      The book explores how artificial inSmart Forests: Reimagining Conservation and Climate Action telligence is transforming the fight against deforestation and climate change. From drones and satellites to machine learning and community-driven networks, it reveals how technology is reshaping forest protection worldwide. Blending science, ethics, and global case studies, this book challenges us to build just, inclusive, and intelligent systems for a future where technology and ecology thrive together.
+    </p>
+   <button onclick="location.href='Contact.html'">Request Copy</button>
+  </div>
+
+  <div class="box">
+  	 <div class="tags">
+    <span class="tag new">NEW</span>
+    <span class="tag year">2025</span>
+  </div>
+  	<span class="price-badge">KES 500</span>
+  	<img src="Digital Nomads.jpg" alt="Digital Nomads">
+    <h2>Digital Nomads <br>2025</h2>
+    <p>
+      The book uncovers how remote work is reshaping modern life across continents—from Bali’s beaches to Nairobi’s co-working hubs. Blending personal stories with sharp analysis, it traces how global citizens are redefining home, community, and the future of work itself. This book offers a vivid look at the promise and paradoxes of location-independent living in an era where freedom, technology, and purpose intersect.</p>
+       <button onclick="location.href='Contact.html'">Request Copy</button>
+  </div>
+
+  <div class="box">
+  	 <div class="tags">
+    <span class="tag new">NEW</span>
+    <span class="tag year">2025</span>
+  </div>
+  	<span class="price-badge">KES 500</span>
+  	<img src="Echoes.png" alt="Echoes of the Machine">
+    <h2>Echoes of the Machine <br>2025</h2>
+    <p>
+      The book explores what happens when technology learns to feel. Through philosophy, neuroscience, and real-world stories, it examines love, grief, and identity in an age of intelligent machines. Are artificial companions easing our loneliness or amplifying it? Thoughtful and provocative, this book reveals how AI is reshaping the meaning of emotion, connection, and what it means to be human.
+    </p>
+    <button onclick="location.href='Contact.html'">Request Copy</button>
+  </div>
+  <div class="box">
+  	 <div class="tags">
+    <span class="tag new">NEW</span>
+    <span class="tag year">2025</span>
+  </div>
+  	<span class="price-badge">KES 500</span>
+  	<img src="digital.png" alt="Digital Afterlife">
+    <h2>Digital Afterlife <br>2025</h2>
+    <p>
+      HThe book examines what happens to our data, memories, and identities after death. As AI resurrection and digital memorials blur the line between life and legacy, this book explores who controls our online remains—and who should. Through legal insight, real stories, and ethical inquiry, it confronts how technology is redefining death, consent, and the right to be forgotten in the digital age.
+    </p>
+   <button onclick="location.href='Contact.html'">Request Copy</button>
+  </div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div>
+      <h3>ABOUT US</h3>
+      <a href="about.html">Who is BBF & Stardust Co. Limited?</a>
+    </div>
+
+    <div>
+      <h3>NEED HELP?</h3>
+      <a href="Contact.html">Contact Us</a>
+    </div>
+
+    <div>
+      <h3>LEGAL</h3>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+
+  </div><hr>
+
+ <p style="text-align:center;margin-top:20px;">
+    © 2025 BBF & Stardust Co. Limited. All rights reserved.
+  </p>
+   <div class="social-icons">
+  <a href="https://www.facebook.com/sylvesterchisika" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://www.tiktok.com/@sly_chizi" target="_blank">
+    <i class="fab fa-tiktok"></i>
+  </a>
+
+  <a href="https://wa.me/254724559723" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+</footer>
+
+<script src="myscript.js"></script>
+
+</body>
+</html>
